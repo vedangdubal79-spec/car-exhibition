@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minni Car Exhibition</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Minni Car Exhibition</h1>
+    <p class="subtitle">Explore our exclusive collection</p>
+  </header>
+
+  <nav class="filters">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="sedan">Sedan</button>
+    <button class="filter-btn" data-filter="suv">SUV</button>
+    <button class="filter-btn" data-filter="sports">Sports</button>
+    <button class="filter-btn" data-filter="electric">Electric</button>
+    <button class="filter-btn" data-filter="classic">Classic</button>
+    <button class="filter-btn" data-filter="favorites">&#9829; Favorites</button>
+  </nav>
+
+  <div class="toolbar">
+    <input type="text" id="searchInput" placeholder="Search cars..." />
+    <select id="sortSelect">
+      <option value="default">Sort: Default</option>
+      <option value="price-asc">Price: Low to High</option>
+      <option value="price-desc">Price: High to Low</option>
+      <option value="name-asc">Name: A–Z</option>
+    </select>
+    <span id="carCount" class="car-count"></span>
+  </div>
+
+  <main class="gallery" id="gallery"></main>
+
+  <div class="modal" id="modal">
+    <div class="modal-content">
+      <button class="close-btn" id="closeModal">&times;</button>
+      <img id="modalImg" src="" alt="" />
+      <div class="modal-info">
+        <h2 id="modalName"></h2>
+        <p id="modalDesc"></p>
+        <ul id="modalSpecs"></ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
